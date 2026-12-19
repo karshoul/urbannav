@@ -1,0 +1,26 @@
+{
+  "name": "urbannav-api",
+  "version": "1.0.0",
+  "description": "REST API for UrbanNav+ (Can Tho) routing, flood scenarios and construction overlays",
+  "type": "module",
+  "private": true,
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.17.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "urbannav",
+    "routing",
+    "cantho",
+    "express"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
