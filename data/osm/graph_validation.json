@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "graphFile": "data/osm/cantho_graph.json",
+  "graphGeneratedAt": "2026-12-19T09:39:14.476Z",
+  "ok": true,
+  "errorCount": 0,
+  "errors": [],
+  "warnings": [
+    "Disconnected graph: 144 island component(s) outside the largest weak component (79530/83195 nodes, 95.595%)."
+  ],
+  "summary": {
+    "nodes": 83195,
+    "edges": 169788,
+    "onewayEdges": 4638,
+    "bidirectionalEdges": 165150,
+    "constructionEdges": 410,
+    "wccCount": 145,
+    "sccCount": 533,
+    "largestWccSize": 79530,
+    "largestSccSize": 64288,
+    "largestWccPercent": 95.595,
+    "largestSccPercent": 77.274,
+    "islandCount": 144,
+    "islandNodeCount": 3665
+  },
+  "connectivity": {
+    "nodeCount": 83195,
+    "edgeCount": 169788,
+    "wccCount": 145,
+    "sccCount": 533,
+    "largestWccSize": 79530,
+    "largestWccPercent": 95.595,
+    "largestWccNodeId": 88978131,
+    "largestSccSize": 64288,
+    "largestSccPercent": 77.274,
+    "largestSccNodeId": 88978131,
+    "wccTopSizes": [
+      79530,
+      792,
+      135
+    ],
+    "sccTopSizes": [
+      64288,
+      14832,
+      792
+    ],
+    "islandCount": 144,
+    "islandNodeCount": 3665,
+    "largestIslandSize": 792,
+    "islands": [
+      {
+        "size": 792,
+        "minNodeId": 6791394373,
+        "sampleNodeIds": [
+          6791394373,
+          6791394374,
+          6791394375,
+          6791394376,
+          6791394377
+        ]
+      },
+      {
+        "size": 135,
+        "minNodeId": 4547453269,
+        "sampleNodeIds": [
+          4547453269,
+          7293466360,
+          7293466361,
+          7293466362,
+          7293466363
+        ]
+      },
+      {
+        "size": 114,
+        "minNodeId": 7326952220,
+        "sampleNodeIds": [
+          7326952220,
+          7326952221,
+          7326952222,
+          7326952223,
+          7326952224
+        ]
+      },
+      {
+        "size": 95,
+        "minNodeId": 7325729623,
+        "sampleNodeIds": [
+          7325729623,
+          7325729624,
+          7325729625,
+          7325729626,
+          7325729627
+        ]
+      },
+      {
+        "size": 78,
+        "minNodeId": 11234048750,
+        "sampleNodeIds": [
+          11234048750,
+          11234048751,
+          11234048752,
+          11234048753,
+          11234048754
+        ]
+      },
+      {
+        "size": 68,
+        "minNodeId": 8834388295,
+        "sampleNodeIds": [
+          8834388295,
+          8834388296,
+          8834388297,
+          8834388298,
+          8834388299
+        ]
+      },
+      {
+        "size": 67,
+        "minNodeId": 4269706774,
+        "sampleNodeIds": [
+          4269706774,
+          4269706775,
+          5334586158,
+          5334586159,
+          7546545302
+        ]
+      },
+      {
+        "size": 57,
+        "minNodeId": 11241815481,
+        "sampleNodeIds": [
+          11241815481,
+          11241815482,
+          11241815483,
+          11241815484,
+          11241815485
+        ]
+      },
+      {
+        "size": 55,
+        "minNodeId": 7546600365,
+        "sampleNodeIds": [
+          7546600365,
+          7546600366,
+          7546600367,
+          7546600368,
+          7546600369
+        ]
+      },
+      {
+        "size": 54,
+        "minNodeId": 7693063457,
+        "sampleNodeIds": [
+          7693063457,
+          7693063477,
+          7693063478,
+          7693063479,
+          7693063480
+        ]
+      },
+      {
+        "size": 53,
+        "minNodeId": 8953114075,
+        "sampleNodeIds": [
+          8953114075,
+          8953114076,
+          8953114077,
+          8953114078,
+          8953114079
+        ]
+      },
+      {
+        "size": 44,
+        "minNodeId": 11247581657,
+        "sampleNodeIds": [
+          11247581657,
+          11247581658,
+          11247581659,
+          11247581660,
+          11247581661
+        ]
+      },
+      {
+        "size": 40,
+        "minNodeId": 11230773394,
+        "sampleNodeIds": [
+          11230773394,
+          11230773395,
+          11230773396,
+          11230773397,
+          11230773398
+        ]
+      },
+      {
+        "size": 40,
+        "minNodeId": 11230844103,
+        "sampleNodeIds": [
+          11230844103,
+          11230844104,
+          11230844105,
+          11230844106,
+          11230844107
+        ]
+      },
+      {
+        "size": 39,
+        "minNodeId": 11230776348,
+        "sampleNodeIds": [
+          11230776348,
+          11230776349,
+          11230776355,
+          11230776358,
+          11230776359
+        ]
+      },
+      {
+        "size": 39,
+        "minNodeId": 11232416070,
+        "sampleNodeIds": [
+          11232416070,
+          11232416071,
+          11232416072,
+          11232416073,
+          11232416074
+        ]
+      },
+      {
+        "size": 37,
+        "minNodeId": 11232416131,
+        "sampleNodeIds": [
+          11232416131,
+          11232416133,
+          11232416134,
+          11232416135,
+          11232416136
+        ]
+      },
+      {
+        "size": 36,
+        "minNodeId": 7351023755,
+        "sampleNodeIds": [
+          7351023755,
+          8834388291,
+          8834388292,
+          8834388293,
+          8834388294
+        ]
+      },
+      {
+        "size": 36,
+        "minNodeId": 11234048714,
+        "sampleNodeIds": [
+          11234048714,
+          11234048715,
+          11234048716,
+          11234048717,
+          11234048718
+        ]
+      },
+      {
+        "size": 36,
+        "minNodeId": 11240517263,
+        "sampleNodeIds": [
+          11240517263,
+          11240517264,
+          11240517265,
+          11240517266,
+          11240517267
+        ]
+      }
+    ],
+    "danglingEdges": 0,
+    "warnings": [
+      "Disconnected graph: 144 island component(s) outside the largest weak component (79530/83195 nodes, 95.595%)."
+    ]
+  },
+  "componentFilter": {
+    "applied": false,
+    "removedNodes": 0,
+    "removedEdges": 0
+  }
+}

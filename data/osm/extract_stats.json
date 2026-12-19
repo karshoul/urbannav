@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "extractorVersion": "extract-v1",
+  "sourceFile": "data/raw/vietnam-latest.osm.pbf",
+  "sourceSizeBytes": 335938791,
+  "sourceMtimeMs": 1797671274315,
+  "bbox": {
+    "minLon": 105.68,
+    "minLat": 9.95,
+    "maxLon": 105.84,
+    "maxLat": 10.14
+  },
+  "scanBbox": {
+    "minLon": 105.675,
+    "minLat": 9.945,
+    "maxLon": 105.845,
+    "maxLat": 10.145
+  },
+  "bufferDeg": 0.005,
+  "extractMode": "pbf-stream",
+  "orderStrategy": "single-scan",
+  "counters": {
+    "nodeItems": 47078309,
+    "nodesInScanBbox": 439660,
+    "highwayWays": 2995108,
+    "shortHighwayWays": 0,
+    "acceptedWays": 10669,
+    "relationsIgnored": 28188,
+    "invalidNodes": 0,
+    "invalidWays": 0,
+    "invalidRefs": 0,
+    "neededNodeIds": 83195,
+    "nodesMatchedPass2": 83195,
+    "nodesInExtract": 83195,
+    "segmentsTotal": 87213,
+    "segmentsResolved": 87213,
+    "missingRefs": 0,
+    "missingRefUnique": 0,
+    "waysWithMissingRefs": 0
+  },
+  "byHighway": {
+    "construction": 29,
+    "cycleway": 14,
+    "footway": 442,
+    "living_street": 21,
+    "motorway": 29,
+    "path": 499,
+    "primary": 102,
+    "residential": 5963,
+    "secondary": 313,
+    "service": 2026,
+    "tertiary": 639,
+    "trunk": 337,
+    "unclassified": 255
+  }
+}

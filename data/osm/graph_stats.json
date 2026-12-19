@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T09:39:14.476Z",
+  "sourceFile": "data/raw/vietnam-latest.osm.pbf",
+  "bbox": {
+    "minLon": 105.68,
+    "minLat": 9.95,
+    "maxLon": 105.84,
+    "maxLat": 10.14
+  },
+  "nodes": 83195,
+  "edges": 169788,
+  "onewayEdges": 4638,
+  "bidirectionalEdges": 165150,
+  "constructionEdges": 410,
+  "ways": {
+    "totalInExtract": 10669,
+    "accepted": 10669,
+    "withEdges": 10669,
+    "unknownOnewayTags": 0
+  },
+  "drops": {
+    "invalidHighwayWays": 0,
+    "invalidWays": 0,
+    "selfLoops": 0,
+    "zeroLength": 0,
+    "missingNodeSegments": 0,
+    "duplicateEdges": 0,
+    "unreferencedNodes": 0
+  },
+  "byHighway": {
+    "construction": {
+      "ways": 29,
+      "edges": 410
+    },
+    "cycleway": {
+      "ways": 14,
+      "edges": 426
+    },
+    "footway": {
+      "ways": 442,
+      "edges": 7896
+    },
+    "living_street": {
+      "ways": 21,
+      "edges": 112
+    },
+    "motorway": {
+      "ways": 29,
+      "edges": 76
+    },
+    "path": {
+      "ways": 499,
+      "edges": 13030
+    },
+    "primary": {
+      "ways": 102,
+      "edges": 938
+    },
+    "residential": {
+      "ways": 5963,
+      "edges": 108223
+    },
+    "secondary": {
+      "ways": 313,
+      "edges": 3493
+    },
+    "service": {
+      "ways": 2026,
+      "edges": 20810
+    },
+    "tertiary": {
+      "ways": 639,
+      "edges": 7856
+    },
+    "trunk": {
+      "ways": 337,
+      "edges": 2172
+    },
+    "unclassified": {
+      "ways": 255,
+      "edges": 4346
+    }
+  },
+  "profiles": {
+    "motorbike": {
+      "maxSpeedKmh": 60
+    },
+    "car": {
+      "maxSpeedKmh": 80
+    },
+    "foot": {
+      "maxSpeedKmh": 5
+    }
+  },
+  "componentFilter": {
+    "applied": false,
+    "keptNodes": 83195,
+    "removedNodes": 0,
+    "keptEdges": 169788,
+    "removedEdges": 0,
+    "largestWccSize": null,
+    "largestWccNodeId": null
+  }
+}

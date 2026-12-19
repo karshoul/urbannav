@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "dataset": "urbannav-cantho-flood-scenarios",
+  "is_experimental": true,
+  "description": "Dataset kịch bản thực nghiệm (synthetic scenario dataset) cho Cần Thơ, dùng để kiểm thử lớp chi phí ngập/triều của UrbanNav+.",
+  "disclaimer": "ĐÂY LÀ DỮ LIỆU KỊCH BẢN THỰC NGHIỆM, KHÔNG phải dữ liệu đo đạc ngập/triều chính thức hay dự báo vận hành. Các vùng bbox và độ sâu (cm) được tổng hợp thủ công từ kiến thức địa bàn khu vực Cần Thơ và chỉ phục vụ thí điểm, kiểm thử.",
+  "units": {
+    "depth_cm": "centimet",
+    "bbox": "[minLon, minLat, maxLon, maxLat] (WGS84 degrees)"
+  },
+  "confidence_note": "confidence là mức tin cậy tương đối của kịch bản thực nghiệm (0..1), không phải xác suất thống kê.",
+  "scenarios": [
+    {
+      "id": "dry_baseline",
+      "name": "Nền khô (dry baseline)",
+      "description": "Kịch bản cơ sở khi không có ngập/triều đáng kể; các vùng trọng điểm được ghi nhận với độ sâu 0 cm.",
+      "zones": [
+        {
+          "id": "dry-ninh-kieu-riverside",
+          "name": "Ninh Kiều ven sông Hậu",
+          "bbox": [105.775, 10.025, 105.795, 10.045],
+          "depth_cm": 0,
+          "source_type": "scenario_experimental_baseline",
+          "confidence": 0.9
+        },
+        {
+          "id": "dry-binh-thuy",
+          "name": "Bình Thủy",
+          "bbox": [105.735, 10.04, 105.755, 10.06],
+          "depth_cm": 0,
+          "source_type": "scenario_experimental_baseline",
+          "confidence": 0.85
+        }
+      ]
+    },
+    {
+      "id": "tide_moderate",
+      "name": "Triều cường mức vừa",
+      "description": "Kịch bản thực nghiệm triều cường mức vừa: ngập nông đến trung bình ở các trục ven sông và vùng trũng thấp.",
+      "zones": [
+        {
+          "id": "moderate-ninh-kieu-riverside",
+          "name": "Ninh Kiều ven sông Hậu",
+          "bbox": [105.775, 10.02, 105.8, 10.05],
+          "depth_cm": 18,
+          "source_type": "scenario_experimental_tide_moderate",
+          "confidence": 0.65
+        },
+        {
+          "id": "moderate-binh-thuy-cai-khe",
+          "name": "Bình Thủy - Cái Khế",
+          "bbox": [105.735, 10.035, 105.765, 10.07],
+          "depth_cm": 22,
+          "source_type": "scenario_experimental_tide_moderate",
+          "confidence": 0.6
+        },
+        {
+          "id": "moderate-cai-rang-low",
+          "name": "Cái Răng vùng trũng",
+          "bbox": [105.78, 9.995, 105.815, 10.025],
+          "depth_cm": 25,
+          "source_type": "scenario_experimental_tide_moderate",
+          "confidence": 0.6
+        },
+        {
+          "id": "moderate-o-mon",
+          "name": "Ô Môn ven sông",
+          "bbox": [105.69, 10.09, 105.725, 10.125],
+          "depth_cm": 12,
+          "source_type": "scenario_experimental_tide_moderate",
+          "confidence": 0.55
+        }
+      ]
+    },
+    {
+      "id": "tide_peak_2025",
+      "name": "Triều cường đỉnh 2025 (mô phỏng)",
+      "description": "Kịch bản thực nghiệm triều cường đỉnh mô phỏng năm 2025: một số vùng vượt ngưỡng xe máy (30 cm) và vùng trũng sâu vượt ngưỡng ô tô (50 cm).",
+      "zones": [
+        {
+          "id": "peak-2025-ninh-kieu-riverside",
+          "name": "Ninh Kiều ven sông Hậu",
+          "bbox": [105.77, 10.015, 105.805, 10.055],
+          "depth_cm": 42,
+          "source_type": "scenario_experimental_tide_peak_2025",
+          "confidence": 0.55
+        },
+        {
+          "id": "peak-2025-binh-thuy",
+          "name": "Bình Thủy - Cái Khế",
+          "bbox": [105.73, 10.03, 105.77, 10.075],
+          "depth_cm": 55,
+          "source_type": "scenario_experimental_tide_peak_2025",
+          "confidence": 0.5
+        },
+        {
+          "id": "peak-2025-cai-rang",
+          "name": "Cái Răng vùng trũng",
+          "bbox": [105.775, 9.99, 105.82, 10.03],
+          "depth_cm": 38,
+          "source_type": "scenario_experimental_tide_peak_2025",
+          "confidence": 0.5
+        },
+        {
+          "id": "peak-2025-o-mon",
+          "name": "Ô Môn ven sông",
+          "bbox": [105.685, 10.085, 105.73, 10.13],
+          "depth_cm": 35,
+          "source_type": "scenario_experimental_tide_peak_2025",
+          "confidence": 0.45
+        }
+      ]
+    }
+  ]
+}

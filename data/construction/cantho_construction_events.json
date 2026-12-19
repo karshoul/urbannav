@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "dataset": "urbannav-cantho-construction-events",
+  "is_experimental": true,
+  "description": "Các sự kiện rào chắn/thi công bổ sung (kịch bản thực nghiệm) ngoài 410 cạnh highway=construction đã có trong cantho_graph.json.",
+  "disclaimer": "ĐÂY LÀ DỮ LIỆU KỊCH BẢN THỰC NGHIỆM cho thí điểm UrbanNav+ tại Cần Thơ; way_ids/bbox được chọn từ đồ thị OSM thực tế nhưng lịch thi công, mức phạt và thời gian hiệu lực là giả lập, không phải thông báo rào chắn chính thức.",
+  "units": {
+    "bbox": "[minLon, minLat, maxLon, maxLat] (WGS84 degrees)",
+    "penalty_multiplier": "hệ số nhân thời gian di chuyển (>= 1); mode=closed coi như không đi được (Infinity) bất kể giá trị này"
+  },
+  "events": [
+    {
+      "id": "evt-2025-quang-trung-resurfacing",
+      "way_ids": [127236381],
+      "mode": "slowdown",
+      "penalty_multiplier": 1.8,
+      "valid_from": "2025-11-01T00:00:00Z",
+      "valid_to": "2026-02-28T23:59:59Z",
+      "source_type": "scenario_experimental_construction",
+      "note": "Thi công cào bóc mặt đường Quang Trung (mô phỏng), giảm tốc độ còn khoảng 55%."
+    },
+    {
+      "id": "evt-2025-30thang4-pipe-laying",
+      "way_ids": [566512549],
+      "mode": "slowdown",
+      "penalty_multiplier": 1.6,
+      "valid_from": "2025-12-01T00:00:00Z",
+      "valid_to": "2026-01-31T23:59:59Z",
+      "source_type": "scenario_experimental_construction",
+      "note": "Đào lấp tuyến cống trên Đường 30 Tháng 4 (mô phỏng), chạy một làn."
+    },
+    {
+      "id": "evt-2025-nguyen-trai-closed",
+      "way_ids": [1351702507],
+      "mode": "closed",
+      "penalty_multiplier": 1,
+      "valid_from": "2025-12-15T00:00:00Z",
+      "valid_to": "2025-12-22T23:59:59Z",
+      "source_type": "scenario_experimental_construction",
+      "note": "Rào chắn toàn bộ Nguyễn Trãi trong đợt thi công ngắn ngày (mô phỏng)."
+    },
+    {
+      "id": "evt-2025-mau-than-barrier",
+      "way_ids": [89606963],
+      "mode": "slowdown",
+      "penalty_multiplier": 2,
+      "valid_from": "2025-11-15T00:00:00Z",
+      "valid_to": "2026-03-15T23:59:59Z",
+      "source_type": "scenario_experimental_construction",
+      "note": "Dựng hàng rào thi công trên Mậu Thân, hai chiều di chuyển chậm (mô phỏng)."
+    },
+    {
+      "id": "evt-2025-ngo-quyen-block-maintenance",
+      "bbox": [105.7855, 10.0334, 105.7886, 10.035],
+      "mode": "slowdown",
+      "penalty_multiplier": 1.4,
+      "valid_from": "2026-01-05T00:00:00Z",
+      "valid_to": "2026-01-20T23:59:59Z",
+      "source_type": "scenario_experimental_construction",
+      "note": "Khu vực sửa chữa hạ tầng quanh Ngô Quyền (mô phỏng), áp dụng theo bbox."
+    }
+  ]
+}

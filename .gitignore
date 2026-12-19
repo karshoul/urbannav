@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/raw/*.osm.pbf
+data/raw/*.json
+scripts/graph-builder/node_modules/
+data/osm/*.osm.pbf
+data/osm/cantho_extract.json
+data/osm/cantho_graph.json
+data/osm/benchmark_results.json

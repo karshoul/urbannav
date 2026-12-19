@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "graphFile": "data/osm/cantho_graph.json",
+  "floodFile": "data/flood/cantho_flood_scenarios.json",
+  "constructionFile": "data/construction/cantho_construction_events.json",
+  "total_rules": 15,
+  "matched_rules": 15,
+  "unmatched_rules": 0,
+  "flood": {
+    "total_rules": 10,
+    "matched_rules": 10,
+    "unmatched_rules": 0,
+    "scenarios": [
+      {
+        "scenario_id": "dry_baseline",
+        "name": "Nền khô (dry baseline)",
+        "total_rules": 2,
+        "matched_rules": 2,
+        "unmatched_rules": 0,
+        "matched_edges": 10944,
+        "max_depth_cm": 0,
+        "rules": [
+          {
+            "rule_id": "dry-ninh-kieu-riverside",
+            "name": "Ninh Kiều ven sông Hậu",
+            "bbox": [
+              105.775,
+              10.025,
+              105.795,
+              10.045
+            ],
+            "depth_cm": 0,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 7770,
+            "sample_edge_ids": [
+              "e:1006436797:0:f",
+              "e:1006436797:0:r",
+              "e:1006436797:10:f",
+              "e:1006436797:10:r",
+              "e:1006436797:11:f"
+            ]
+          },
+          {
+            "rule_id": "dry-binh-thuy",
+            "name": "Bình Thủy",
+            "bbox": [
+              105.735,
+              10.04,
+              105.755,
+              10.06
+            ],
+            "depth_cm": 0,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 3174,
+            "sample_edge_ids": [
+              "e:1013967854:0:f",
+              "e:1013967854:0:r",
+              "e:1013967854:1:f",
+              "e:1013967854:1:r",
+              "e:1083926127:0:f"
+            ]
+          }
+        ]
+      },
+      {
+        "scenario_id": "tide_moderate",
+        "name": "Triều cường mức vừa",
+        "total_rules": 4,
+        "matched_rules": 4,
+        "unmatched_rules": 0,
+        "matched_edges": 30756,
+        "max_depth_cm": 25,
+        "rules": [
+          {
+            "rule_id": "moderate-ninh-kieu-riverside",
+            "name": "Ninh Kiều ven sông Hậu",
+            "bbox": [
+              105.775,
+              10.02,
+              105.8,
+              10.05
+            ],
+            "depth_cm": 18,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 9875,
+            "sample_edge_ids": [
+              "e:1006436797:0:f",
+              "e:1006436797:0:r",
+              "e:1006436797:10:f",
+              "e:1006436797:10:r",
+              "e:1006436797:11:f"
+            ]
+          },
+          {
+            "rule_id": "moderate-binh-thuy-cai-khe",
+            "name": "Bình Thủy - Cái Khế",
+            "bbox": [
+              105.735,
+              10.035,
+              105.765,
+              10.07
+            ],
+            "depth_cm": 22,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 10966,
+            "sample_edge_ids": [
+              "e:1013967854:0:f",
+              "e:1013967854:0:r",
+              "e:1013967854:1:f",
+              "e:1013967854:1:r",
+              "e:1046737765:0:f"
+            ]
+          },
+          {
+            "rule_id": "moderate-cai-rang-low",
+            "name": "Cái Răng vùng trũng",
+            "bbox": [
+              105.78,
+              9.995,
+              105.815,
+              10.025
+            ],
+            "depth_cm": 25,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 5884,
+            "sample_edge_ids": [
+              "e:1008346395:0:f",
+              "e:1008346395:0:r",
+              "e:1008346395:1:f",
+              "e:1008346395:1:r",
+              "e:1008346395:2:f"
+            ]
+          },
+          {
+            "rule_id": "moderate-o-mon",
+            "name": "Ô Môn ven sông",
+            "bbox": [
+              105.69,
+              10.09,
+              105.725,
+              10.125
+            ],
+            "depth_cm": 12,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 4854,
+            "sample_edge_ids": [
+              "e:1111534066:0:f",
+              "e:1111534066:0:r",
+              "e:1111534066:1:f",
+              "e:1111534066:1:r",
+              "e:1111534066:2:f"
+            ]
+          }
+        ]
+      },
+      {
+        "scenario_id": "tide_peak_2025",
+        "name": "Triều cường đỉnh 2025 (mô phỏng)",
+        "total_rules": 4,
+        "matched_rules": 4,
+        "unmatched_rules": 0,
+        "matched_edges": 45201,
+        "max_depth_cm": 55,
+        "rules": [
+          {
+            "rule_id": "peak-2025-ninh-kieu-riverside",
+            "name": "Ninh Kiều ven sông Hậu",
+            "bbox": [
+              105.77,
+              10.015,
+              105.805,
+              10.055
+            ],
+            "depth_cm": 42,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 14011,
+            "sample_edge_ids": [
+              "e:1006436797:0:f",
+              "e:1006436797:0:r",
+              "e:1006436797:10:f",
+              "e:1006436797:10:r",
+              "e:1006436797:11:f"
+            ]
+          },
+          {
+            "rule_id": "peak-2025-binh-thuy",
+            "name": "Bình Thủy - Cái Khế",
+            "bbox": [
+              105.73,
+              10.03,
+              105.77,
+              10.075
+            ],
+            "depth_cm": 55,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 17318,
+            "sample_edge_ids": [
+              "e:1013967854:0:f",
+              "e:1013967854:0:r",
+              "e:1013967854:1:f",
+              "e:1013967854:1:r",
+              "e:1015837178:0:f"
+            ]
+          },
+          {
+            "rule_id": "peak-2025-cai-rang",
+            "name": "Cái Răng vùng trũng",
+            "bbox": [
+              105.775,
+              9.99,
+              105.82,
+              10.03
+            ],
+            "depth_cm": 38,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 10117,
+            "sample_edge_ids": [
+              "e:1006436797:0:f",
+              "e:1006436797:0:r",
+              "e:1006436797:10:f",
+              "e:1006436797:10:r",
+              "e:1006436797:11:f"
+            ]
+          },
+          {
+            "rule_id": "peak-2025-o-mon",
+            "name": "Ô Môn ven sông",
+            "bbox": [
+              105.685,
+              10.085,
+              105.73,
+              10.13
+            ],
+            "depth_cm": 35,
+            "match_type": "bbox",
+            "matched": true,
+            "matched_edge_count": 7766,
+            "sample_edge_ids": [
+              "e:1061941526:0:f",
+              "e:1061941526:0:r",
+              "e:1061941526:1:f",
+              "e:1061941526:1:r",
+              "e:1061941526:2:f"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "construction": {
+    "total_rules": 5,
+    "matched_rules": 5,
+    "unmatched_rules": 0,
+    "matched_edges": 145,
+    "rules": [
+      {
+        "rule_id": "evt-2025-quang-trung-resurfacing",
+        "mode": "slowdown",
+        "penalty_multiplier": 1.8,
+        "valid_from": "2025-11-01T00:00:00Z",
+        "valid_to": "2026-02-28T23:59:59Z",
+        "way_ids": [
+          127236381
+        ],
+        "match_type": "way_id",
+        "matched": true,
+        "matched_edge_count": 6,
+        "sample_edge_ids": [
+          "e:127236381:0:f",
+          "e:127236381:1:f",
+          "e:127236381:2:f",
+          "e:127236381:3:f",
+          "e:127236381:4:f"
+        ]
+      },
+      {
+        "rule_id": "evt-2025-30thang4-pipe-laying",
+        "mode": "slowdown",
+        "penalty_multiplier": 1.6,
+        "valid_from": "2025-12-01T00:00:00Z",
+        "valid_to": "2026-01-31T23:59:59Z",
+        "way_ids": [
+          566512549
+        ],
+        "match_type": "way_id",
+        "matched": true,
+        "matched_edge_count": 27,
+        "sample_edge_ids": [
+          "e:566512549:0:f",
+          "e:566512549:10:f",
+          "e:566512549:11:f",
+          "e:566512549:12:f",
+          "e:566512549:13:f"
+        ]
+      },
+      {
+        "rule_id": "evt-2025-nguyen-trai-closed",
+        "mode": "closed",
+        "penalty_multiplier": 1,
+        "valid_from": "2025-12-15T00:00:00Z",
+        "valid_to": "2025-12-22T23:59:59Z",
+        "way_ids": [
+          1351702507
+        ],
+        "match_type": "way_id",
+        "matched": true,
+        "matched_edge_count": 18,
+        "sample_edge_ids": [
+          "e:1351702507:0:f",
+          "e:1351702507:0:r",
+          "e:1351702507:1:f",
+          "e:1351702507:1:r",
+          "e:1351702507:2:f"
+        ]
+      },
+      {
+        "rule_id": "evt-2025-mau-than-barrier",
+        "mode": "slowdown",
+        "penalty_multiplier": 2,
+        "valid_from": "2025-11-15T00:00:00Z",
+        "valid_to": "2026-03-15T23:59:59Z",
+        "way_ids": [
+          89606963
+        ],
+        "match_type": "way_id",
+        "matched": true,
+        "matched_edge_count": 12,
+        "sample_edge_ids": [
+          "e:89606963:0:f",
+          "e:89606963:10:f",
+          "e:89606963:11:f",
+          "e:89606963:1:f",
+          "e:89606963:2:f"
+        ]
+      },
+      {
+        "rule_id": "evt-2025-ngo-quyen-block-maintenance",
+        "mode": "slowdown",
+        "penalty_multiplier": 1.4,
+        "valid_from": "2026-01-05T00:00:00Z",
+        "valid_to": "2026-01-20T23:59:59Z",
+        "bbox": [
+          105.7855,
+          10.0334,
+          105.7886,
+          10.035
+        ],
+        "match_type": "bbox",
+        "matched": true,
+        "matched_edge_count": 82,
+        "sample_edge_ids": [
+          "e:1191973258:0:f",
+          "e:1191973258:0:r",
+          "e:1191973258:1:f",
+          "e:1191973258:1:r",
+          "e:1191973258:2:f"
+        ]
+      }
+    ]
+  },
+  "unmatched": []
+}
